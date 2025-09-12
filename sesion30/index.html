@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DOM y Eventos</title>
+  <style>
+    .prueba {
+      font-size: 30px;
+      color: #fa0505;
+      background-color: yellow;
+    }
+    .foco-img {
+      width: 120px;
+      height: auto;
+      border-radius: 20px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+      transition: transform 0.2s;
+    }
+    .foco-img:hover {
+      transform: scale(1.08) rotate(-2deg);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+    }
+    .oculto {
+      display: none;
+    }
+
+    /* 🔹 Texto que crece con hover */
+    #textoExtra {
+      font-size: 20px;
+      transition: transform 0.3s ease; /* animación suave */
+      display: inline-block; /* necesario para transform */
+    }
+    #textoExtra:hover {
+      transform: scale(1.5); /* agranda al pasar el mouse */
+      color: blue; /* opcional, cambia color también */
+    }
+  </style>
+</head>
+<body>
+  <h1>DOM y Eventos</h1>
+
+  <p id="texto1">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Unde, assumenda?</p>
+  
+
+  <!-- Botones -->
+  <button id="btnColocar">Prender</button>
+  <button id="btnQuitar">Apagar</button><br><br>
+  
+  <!-- Imágenes -->
+  <img id="focoPrendido" src="foco prendido.webp" alt="Foco prendido" class="foco-img oculto">
+  <img id="focoApagado" src="foco apagado.webp" alt="Foco apagado" class="foco-img">
+
+  <button id="btnInterruptor">Interruptor</button><br>
+  <p id="textoExtra">Este texto crece al pasar el puntero 🔎</p>
+  <!-- Script externo -->
+  <script src="script.js"></script>
+</body>
+</html>
